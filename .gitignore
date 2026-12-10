@@ -1,0 +1,4 @@
+tools/showcase-raw/
+__pycache__/
+tools/preview.html
+tools/preview-activity.svg
